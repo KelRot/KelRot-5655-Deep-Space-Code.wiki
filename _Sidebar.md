@@ -1,5 +1,5 @@
 ### 0. [Home](#home) <br/>
-### 1. [Elektronik Sistem](#elektronik-sistem) <br/>
+### 1. [Elektronik Sistem](elektronik-sistem) <br/>
 ### 2. [Sistemler](#sistemler) <br/>
 - [Sürüş Sistemi](#sürüş-sistemi) 
 - [Asansör Sistemi](#asansör-sistemi) 
