@@ -1,1 +1,1 @@
-<sosyal medya>
+[sosyal medya]
