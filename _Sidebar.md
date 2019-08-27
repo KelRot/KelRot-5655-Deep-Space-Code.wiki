@@ -1,4 +1,4 @@
-### 0. [Giriş](giriş) <br/>
+### 0. [Giriş](home) <br/>
 ### 1. [Elektronik Sistem](elektronik-sistem) <br/>
 ### 2. [Sistemler](sistemler) <br/>
 - [Sürüş Sistemi](sürüş-sistemi) 
