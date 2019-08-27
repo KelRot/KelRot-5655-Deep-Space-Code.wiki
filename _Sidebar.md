@@ -7,6 +7,6 @@
 - [Intake Cargo Alma ve Atma Sistemi](intake-cargo-alma-ve-atma-sistemi)
 - [Intake Hatch Asma Sistemi](intake-hatch-alma-ve-asma-sistemi) 
 
-### 3. [Ekstra Kontrol Sistemleri](#ekstra-kontrol-sistemleri) <br/>
-### 4. [Son notlar](#son-notlar) 
+### 3. [Ekstra Kontrol Sistemleri](ekstra-kontrol-sistemleri) <br/>
+### 4. [Son notlar](son-notlar) 
 
