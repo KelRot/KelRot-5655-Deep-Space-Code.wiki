@@ -1,1 +1,3 @@
-<a href="https://www.instagram.com/kelrot5655/?hl=tr"><img src="https://cdn2.iconfinder.com/data/icons/harmonicons-04/64/instagram-512.png" alt="Girl in a jacket" width="18" height="18">@kelrot5655 </a> 
+<a href="https://www.instagram.com/kelrot5655/?hl=tr">
+<img src="https://cdn2.iconfinder.com/data/icons/harmonicons-04/64/instagram-512.png" alt="instagram"width="20" height="20" align="top">@kelrot5655
+</a>
